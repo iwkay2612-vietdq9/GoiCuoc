@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tạo Ảnh Gói Cước - Viettel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Roboto:wght@400;500;700;900&family=Montserrat:wght@400;500;600;700;800;900&family=Nunito:wght@400;600;700;800;900&family=Open+Sans:wght@400;600;700;800&family=Lato:wght@400;700;900&family=Poppins:wght@400;500;600;700;800;900&family=Quicksand:wght@400;500;600;700&family=Raleway:wght@400;500;600;700;800;900&family=Oswald:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800;900&family=Noto+Sans:wght@400;500;600;700;800;900&family=Source+Sans+3:wght@400;500;600;700;800;900&family=Barlow:wght@400;500;600;700;800;900&family=Lexend:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&family=Cabin:wght@400;500;600;700&family=Josefin+Sans:wght@400;500;600;700&family=Comfortaa:wght@400;500;600;700&family=Kanit:wght@400;500;600;700;800;900&family=Sarabun:wght@400;700;800&family=Mulish:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&family=Fira+Sans:wght@400;500;600;700;800;900&family=Ubuntu:wght@400;500;700&family=Dosis:wght@400;500;600;700;800&family=Signika:wght@400;500;600;700&family=Rubik:wght@400;500;600;700;800;900&family=Exo+2:wght@400;500;600;700;800;900&family=Karla:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=Archivo:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <aside class="control-panel">
+            <div class="panel-header">
+                <div class="logo-area">
+                    <span class="logo-icon">🖼️</span>
+                    <h1>Tạo Ảnh Gói Cước</h1>
+                </div>
+                <p class="subtitle">Chọn gói cước, nhập tiêu đề và xuất ảnh</p>
+            </div>
+
+            <div class="panel-scroll">
+                <!-- Title -->
+                <div class="section">
+                    <label class="section-label"><span class="label-icon">✏️</span> Tiêu đề ảnh</label>
+                    <input type="text" id="imageTitle" class="title-input"
+                        value="TOP CÁC GÓI CƯỚC 5G ĐẾN TỪ NHÀ MẠNG VIETTEL" placeholder="Nhập tiêu đề ảnh...">
+                    <div class="control-grid" style="margin-top:8px">
+                        <div class="ctrl-row"><span class="ctrl-label">Cỡ chữ:</span><input type="range"
+                                id="sizeTitleText" min="20" max="70" value="46" class="ctrl-range"><span
+                                class="range-val" id="valTitleSize">46</span></div>
+                        <div class="ctrl-row"><span class="ctrl-label">Màu chữ:</span><input type="color"
+                                id="colorTitleText" value="#ffffff" class="ctrl-color"><span class="color-hex"
+                                id="hexTitleText">#ffffff</span></div>
+                        <div class="ctrl-row"><span class="ctrl-label">Màu nền:</span><input type="color"
+                                id="colorTitleBg" value="#e91e63" class="ctrl-color"><span class="color-hex"
+                                id="hexTitleBg">#e91e63</span></div>
+                    </div>
+                </div>
+
+                <!-- Font -->
+                <div class="section">
+                    <label class="section-label"><span class="label-icon">🔤</span> Font chữ</label>
+                    <div class="control-grid">
+                        <div class="ctrl-row"><span class="ctrl-label">Tiêu đề:</span><select id="fontTitle"
+                                class="ctrl-select"></select></div>
+                        <div class="ctrl-row"><span class="ctrl-label">Nội dung:</span><select id="fontContent"
+                                class="ctrl-select"></select></div>
+                    </div>
+                </div>
+
+                <!-- Font Size -->
+                <div class="section">
+                    <label class="section-label"><span class="label-icon">📏</span> Cỡ chữ</label>
+                    <div class="control-grid">
+                        <div class="ctrl-row"><span class="ctrl-label">Tên gói:</span><input type="range"
+                                id="sizePackageName" min="16" max="60" value="36" class="ctrl-range"><span
+                                class="range-val" id="valPackageName">36</span></div>
+                        <div class="ctrl-row"><span class="ctrl-label">Nội dung:</span><input type="range"
+                                id="sizeDetail" min="12" max="40" value="24" class="ctrl-range"><span class="range-val"
+                                id="valDetail">24</span></div>
+                        <div class="ctrl-row"><span class="ctrl-label">Giá tiền:</span><input type="range"
+                                id="sizePrice" min="20" max="70" value="44" class="ctrl-range"><span class="range-val"
+                                id="valPrice">44</span></div>
+                    </div>
+                </div>
+
+                <!-- Text Colors -->
+                <div class="section">
+                    <label class="section-label"><span class="label-icon">🎨</span> Màu chữ</label>
+                    <div class="control-grid">
+                        <div class="ctrl-row"><span class="ctrl-label">Tên gói:</span><input type="color" id="colorName"
+                                value="#1565c0" class="ctrl-color"><span class="color-hex" id="hexName">#1565c0</span>
+                        </div>
+                        <div class="ctrl-row"><span class="ctrl-label">Mô tả 1:</span><input type="color"
+                                id="colorDetail1" value="#d32f2f" class="ctrl-color"><span class="color-hex"
+                                id="hexDetail1">#d32f2f</span></div>
+                        <div class="ctrl-row"><span class="ctrl-label">Mô tả 2:</span><input type="color"
+                                id="colorDetail2" value="#d32f2f" class="ctrl-color"><span class="color-hex"
+                                id="hexDetail2">#d32f2f</span></div>
+                        <div class="ctrl-row"><span class="ctrl-label">Mô tả 3:</span><input type="color"
+                                id="colorDetail3" value="#d32f2f" class="ctrl-color"><span class="color-hex"
+                                id="hexDetail3">#d32f2f</span></div>
+                        <div class="ctrl-row"><span class="ctrl-label">Cú pháp:</span><input type="color"
+                                id="colorSyntax" value="#1b5e20" class="ctrl-color"><span class="color-hex"
+                                id="hexSyntax">#1b5e20</span></div>
+                        <div class="ctrl-row"><span class="ctrl-label">Giá tiền:</span><input type="color"
+                                id="colorPrice" value="#d32f2f" class="ctrl-color"><span class="color-hex"
+                                id="hexPrice">#d32f2f</span></div>
+                    </div>
+                </div>
+
+                <!-- Column Width & Row Height -->
+                <div class="section">
+                    <label class="section-label"><span class="label-icon">↔️</span> Kích thước bảng</label>
+                    <div class="control-grid">
+                        <div class="ctrl-row"><span class="ctrl-label">Cột tên:</span><input type="range"
+                                id="colWidthName" min="100" max="350" value="180" class="ctrl-range"><span
+                                class="range-val" id="valColName">180</span></div>
+                        <div class="ctrl-row"><span class="ctrl-label">Cột giá:</span><input type="range"
+                                id="colWidthPrice" min="80" max="300" value="130" class="ctrl-range"><span
+                                class="range-val" id="valColPrice">130</span></div>
+                        <div class="ctrl-row"><span class="ctrl-label">Cao hàng:</span><input type="range"
+                                id="rowHeight" min="60" max="300" value="200" class="ctrl-range"><span class="range-val"
+                                id="valRowHeight">200</span></div>
+                    </div>
+                </div>
+
+                <!-- Line Style -->
+                <div class="section">
+                    <label class="section-label"><span class="label-icon">📐</span> Đường kẻ bảng</label>
+                    <div class="control-grid">
+                        <div class="ctrl-row"><span class="ctrl-label">Kiểu:</span><select id="lineStyle"
+                                class="ctrl-select">
+                                <option value="solid">Liền</option>
+                                <option value="dashed">Đứt nét</option>
+                                <option value="dotted">Chấm chấm</option>
+                            </select></div>
+                        <div class="ctrl-row"><span class="ctrl-label">Độ dày:</span><input type="range" id="lineWidth"
+                                min="1" max="6" value="2" class="ctrl-range"><span class="range-val"
+                                id="valLineWidth">2</span></div>
+                    </div>
+                </div>
+
+                <!-- Background -->
+                <div class="section">
+                    <label class="section-label"><span class="label-icon">🖼️</span> Ảnh nền</label>
+                    <div class="bg-upload-area">
+                        <input type="file" id="bgImageInput" accept="image/*" hidden>
+                        <button class="btn-upload" id="btnUploadBg"><span>📁</span> Chọn ảnh nền</button>
+                        <button class="btn-remove-bg" id="btnRemoveBg" style="display:none;">❌ Xóa ảnh nền</button>
+                        <div class="bg-preview" id="bgPreview" style="display:none;"><img id="bgPreviewImg"
+                                alt="preview"></div>
+                    </div>
+                    <div class="control-grid" style="margin-top:8px" id="bgColorControls">
+                        <div class="ctrl-row"><span class="ctrl-label">Màu trên:</span><input type="color"
+                                id="colorBgTop" value="#fff9c4" class="ctrl-color"><span class="color-hex"
+                                id="hexBgTop">#fff9c4</span></div>
+                        <div class="ctrl-row"><span class="ctrl-label">Màu dưới:</span><input type="color"
+                                id="colorBgBottom" value="#c8e6c9" class="ctrl-color"><span class="color-hex"
+                                id="hexBgBottom">#c8e6c9</span></div>
+                    </div>
+                </div>
+
+                <!-- Package List -->
+                <div class="section">
+                    <label class="section-label"><span class="label-icon">📦</span> Gói cước <span class="badge"
+                            id="selectedCount">0</span></label>
+                    <div class="pkg-toolbar">
+                        <div class="search-box"><span class="search-icon">🔍</span><input type="text" id="searchInput"
+                                placeholder="Tìm gói cước..."></div>
+                        <button class="btn-add-pkg" id="btnAddPkg" title="Thêm gói cước mới">＋</button>
+                    </div>
+                    <div class="pkg-import-toolbar">
+                        <input type="file" id="excelImportInput" accept=".xlsx,.xls" hidden>
+                        <button class="btn-import-excel" id="btnImportExcel" title="Import gói cước từ Excel">📥 Import
+                            Excel</button>
+                        <button class="btn-download-template" id="btnDownloadTemplate" title="Tải file mẫu Excel">📄 Tải
+                            file mẫu</button>
+                    </div>
+                    <div class="package-list" id="packageList"></div>
+                </div>
+            </div>
+
+            <div class="export-section">
+                <button class="btn-export" id="btnExport"><span class="btn-icon">📥</span> Tải PNG</button>
+                <button class="btn-export btn-export-jpg" id="btnExportJPG"><span class="btn-icon">🖼️</span> Tải
+                    JPG</button>
+            </div>
+        </aside>
+
+        <main class="preview-panel">
+            <div class="preview-header">
+                <h2>Xem trước</h2><span class="dim-label">1080 × 1920</span>
+            </div>
+            <div class="canvas-wrapper"><canvas id="mainCanvas" width="1080" height="1920"></canvas></div>
+        </main>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 id="modalTitle">Thêm gói cước mới</h3><button class="modal-close" id="modalClose">✕</button>
+            </div>
+            <div class="modal-body">
+                <label>Tên gói <span class="req">*</span></label>
+                <input type="text" id="pkgNameInput" placeholder="VD: 5G500B">
+                <label>Mô tả 1 <span class="req">*</span></label>
+                <input type="text" id="pkgDetail1Input" placeholder="VD: 20GB/ngày & 200GB lưu trữ Mybox">
+                <label>Mô tả 2</label>
+                <input type="text" id="pkgDetail2Input" placeholder="VD: 20P/cuộc gọi nội mạng + 500P ngoại mạng">
+                <label>Mô tả 3</label>
+                <input type="text" id="pkgDetail3Input" placeholder="VD: Thêm thông tin mô tả...">
+                <label>Cú pháp đăng ký <span class="req">*</span></label>
+                <input type="text" id="pkgSyntaxInput" placeholder="VD: 5G500B Vin gửi 290">
+                <label>Giá <span class="req">*</span></label>
+                <input type="text" id="pkgPriceInput" placeholder="VD: 500K">
+            </div>
+            <div class="modal-footer"><button class="btn-cancel" id="btnCancel">Hủy</button><button class="btn-save"
+                    id="btnSave">Lưu</button></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
